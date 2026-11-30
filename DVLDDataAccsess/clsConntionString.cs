@@ -8,6 +8,6 @@ namespace DVLDDataAccsess
 {
     public class clsConntionString
     {
-        static public string Conntion = "server=.;DataBase=DVLD;User ID=sa;Password=sa123456";
+        static public string Conntion = "server=.;DataBase=;User ID=;Password=";
     }
 }
